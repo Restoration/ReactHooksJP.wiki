@@ -56,6 +56,7 @@ const reducer = (state, action) => {
 };
 
 const App = () => {
+  // ここでHooksを使用して分割
   const [count1, dispatch1] = useReducer(reducer, initialState);
   const [count2, dispatch2] = useReducer(reducer, initialState);
   return (
