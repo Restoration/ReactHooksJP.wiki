@@ -58,7 +58,6 @@ export default withMousePosition(App);
 ```
 
 ## Hooks
-### Hooks
 ```useMousePosition.js
 import React, { useState, useEffect } from 'react';
 
