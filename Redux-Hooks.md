@@ -1,7 +1,7 @@
-ファイルを分けずに最小のRedux構成でコードを書く
+ファイルを分けずに最小のRedux構成
 
 ```javascript
-import React, { useReducer } from 'react'; // useReducerはHooks内に含まれます
+import React, { useReducer } from 'react';
 
 const initialState = 0;
 const reducer = (state, action) => {
@@ -14,7 +14,6 @@ const reducer = (state, action) => {
 };
 
 const  App = () => {
-  // const [現在の値, 更新用関数] = useReducer(reducer関数, 初期値);
   const [count, dispatch] = useReducer(reducer, initialState);
   return (
     <div>
