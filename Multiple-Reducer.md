@@ -41,7 +41,7 @@ const App = () => {
 export default App;
 ```
 
-しかしながら上記のコードが分割した方が綺麗になります。上記のコードをHooksで分割したものが以下
+しかしながら上記のコードは分割した方が綺麗になります。  上記のコードをHooksで分割したものが以下
 ```javascript
 import React, { useReducer } from 'react';
 
@@ -78,3 +78,6 @@ const App = () => {
 
 export default App;
 ```
+
+## 参照元
+[How to use useReducer in React Hooks for performance optimization](https://medium.com/crowdbotics/how-to-use-usereducer-in-react-hooks-for-performance-optimization-ecafca9e7bf5)
